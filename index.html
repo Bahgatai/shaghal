@@ -10,7 +10,7 @@
 <style>
 :root{--bg:#0f1720;--card:#17212c;--line:#263444;--text:#eef3f8;--mut:#9fb0c1;--acc:#2ed3a0;--acc2:#1aa57d}
 *{box-sizing:border-box}
-body{margin:0;font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+body{margin:0;overflow-x:hidden;font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
 .wrap{max-width:820px;margin:0 auto;padding:0 20px}
 header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
 .logo{font-weight:800;font-size:24px;color:var(--acc)}
@@ -36,7 +36,7 @@ form{display:grid;gap:12px;max-width:480px;margin:0 auto}
 input,select{width:100%;font:inherit;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0c131a;color:var(--text)}
 input:focus,select:focus{outline:2px solid var(--acc)}
 label{font-size:15px;color:var(--mut)}
-.hp{position:absolute;left:-9999px}
+.hp{position:absolute;opacity:0;width:0;height:0;padding:0;border:0;pointer-events:none}
 #msg{text-align:center;min-height:28px;font-weight:600}
 footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;color:var(--mut);font-size:14px;text-align:center}
 </style>
