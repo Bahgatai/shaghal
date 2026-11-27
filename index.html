@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شغّال | موظفك الذكي، مش شات بوت</title>
+<meta name="description" content="شغّال: فكرة موظف ذكي يشتغل على متصفحك بدالك بأمرك وتحت سيطرتك. وصول مبكر، قائمة انتظار مفتوحة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1720;--card:#17212c;--line:#263444;--text:#eef3f8;--mut:#9fb0c1;--acc:#2ed3a0;--acc2:#1aa57d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:24px;color:var(--acc)}
+.badge{font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:2px 12px;border-radius:99px}
+.hero{padding:48px 0 32px;text-align:center}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.35;margin:0 0 16px;font-weight:800}
+h1 span{color:var(--acc)}
+.sub{color:var(--mut);font-size:19px;max-width:620px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--acc);color:#04251b;border:0;font:inherit;font-weight:800;padding:12px 28px;border-radius:12px;cursor:pointer;text-decoration:none;font-size:18px}
+.btn:hover{background:var(--acc2)}
+.btn:disabled{opacity:.6;cursor:wait}
+section{padding:28px 0}
+h2{font-size:26px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card b{display:block;margin-bottom:4px;font-size:18px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+ol{padding-inline-start:22px;color:var(--mut)}
+ol li{margin-bottom:6px}
+ol b{color:var(--text)}
+.note{background:#1d2a1f;border:1px solid #35523b;border-radius:14px;padding:16px;color:#cfe8d3}
+form{display:grid;gap:12px;max-width:480px;margin:0 auto}
+input,select{width:100%;font:inherit;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0c131a;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--acc)}
+label{font-size:15px;color:var(--mut)}
+.hp{position:absolute;left:-9999px}
+#msg{text-align:center;min-height:28px;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;color:var(--mut);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">شغّال</div><div class="badge">وصول مبكر - لسه تحت البناء</div></header>
+
+<div class="hero">
+<h1>موظفك الذكي،<br><span>مش شات بوت</span></h1>
+<p class="sub">شات بوت بيرد عليك. شغّال فكرته إنه يشتغل على متصفحك بدالك: تكتب طلبك بالعربي، وهو يعمله قدامك وبإذنك.</p>
+<a class="btn" href="#join">سجّل في قائمة الانتظار</a>
+</div>
+
+<section>
+<div class="note"><b>بصراحة:</b> شغّال لسه في مرحلة الفكرة والتجريب. مفيش منتج جاهز للتحميل النهارده. التسجيل تحت معناه إنك تبقى من الأوائل اللي نبلغهم لما تبقى فيه نسخة تجريبية، من غير أي التزام ومن غير دفع.</div>
+</section>
+
+<section>
+<h2>الفكرة</h2>
+<div class="grid">
+<div class="card"><b>تكلمه عادي</b><p>تكتب أو تتكلم بالعربي بدل ما تتعلم أدوات معقدة.</p></div>
+<div class="card"><b>ينفذ على المتصفح</b><p>الهدف إضافة كروم بتحوّل طلبك لخطوات على صفحات الويب اللي أنت فاتحها.</p></div>
+<div class="card"><b>أنت المتحكم</b><p>نية التصميم: يعرض الخطوات، يطلب موافقتك قبل أي حاجة حساسة، وفيه زرار إيقاف فوري.</p></div>
+</div>
+</section>
+
+<section>
+<h2>إزاي هيشتغل (الخطة، مش وعد)</h2>
+<ol>
+<li><b>أول مرحلة:</b> مهام محددة وبسيطة على المتصفح، تتجرب مع عدد صغير من الناس.</li>
+<li><b>بعدها:</b> نوسّع حسب ملاحظات المجربين.</li>
+<li><b>ممكن بعدين:</b> تطبيق على سطح المكتب لو الناس احتاجته.</li>
+</ol>
+<p style="color:var(--mut);font-size:15px">المواعيد والمميزات ممكن تتغير. مش بنوعد بنتيجة أو دخل معين من استخدامه.</p>
+</section>
+
+<section id="join">
+<h2 style="text-align:center">قائمة الانتظار</h2>
+<form id="f">
+<label>الاسم<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>الإيميل<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label>هتستخدمه في إيه؟ (اختياري)<input name="use_case" maxlength="200" placeholder="مثلا: متابعة الإيميلات، تعبئة فورم..."></label>
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off">
+<input type="hidden" name="access_key" value="92ca36ed-5e9c-46ef-b93f-2d7af3f910a4"><input type="hidden" name="subject" value="Shaghal waitlist signup">
+<button class="btn" id="b" type="submit">سجّلني</button>
+<div id="msg" role="status"></div>
+</form>
+<p style="text-align:center;color:var(--mut);font-size:14px">بنستخدم بياناتك بس عشان نبلغك بالنسخة التجريبية. مش بنبيعها.</p>
+</section>
+
+<footer>شغّال © 2026 - وصول مبكر. لسه مفيش منتج منشور.</footer>
+</div>
+<script>
+const ENDPOINT="https://api.web3forms.com/submit";
+document.getElementById('f').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const b=document.getElementById('b'),m=document.getElementById('msg'),f=e.target;
+ if(f._honey.value) return;
+ b.disabled=true;m.textContent='...';
+ try{
+  const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok&&j.success!==false){m.style.color='#2ed3a0';m.textContent='تمام، سجلناك. هنبلغك لما تبقى فيه نسخة تجريبية.';f.reset();}
+  else throw 0;
+ }catch(_){m.style.color='#ff8a8a';m.textContent='حصلت مشكلة. جرّب تاني بعد شوية.';}
+ b.disabled=false;
+});
+</script>
+</body>
+</html>
